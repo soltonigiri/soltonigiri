@@ -45,9 +45,6 @@ skipまたはtodoの後も`currentlyRunningTest`が残る問題を修正。
 [oxc \#26160](https://github.com/oxc-project/oxc/pull/26160)\
 `no-useless-spread`の誤検出を修正し、呼び出し元の型が不明な`slice()`の結果ではスプレッド構文を維持。
 
-[workerd \#7174](https://github.com/cloudflare/workerd/pull/7174)\
-worker logへ`console.trace()`のstackを追加し、Inspectorとtailの既存動作を維持。
-
 [opentelemetry-js-contrib \#3707](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3707)\
 `ioredis` callbackが複数回呼ばれてもspanを重複終了しないよう修正。
 
@@ -93,7 +90,10 @@ prefixが重なるtable keyの補間に挿入順依存があることを指摘�
 同じタイトルのテストを並行実行するとアサーションの状態が混ざる問題を再現し、実行ごとに一意の識別子を使うよう提案。
 
 <details>
-<summary>未マージで終了 (1)</summary>
+<summary>未マージで終了 (2)</summary>
+
+[workerd \#7174](https://github.com/cloudflare/workerd/pull/7174)\
+worker logへ`console.trace()`のstackを追加し、Inspectorとtailの既存動作を維持。
 
 [langchainjs \#11329](https://github.com/langchain-ai/langchainjs/pull/11329)\
 `ChatBedrockConverse`に再試行設定を反映し、ストリーミングでは出力の重複を避けるため再試行を初期化時に限定。

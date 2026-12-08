@@ -45,9 +45,6 @@ Documented why mocks can miss separately installed copies of a dependency and ho
 [oxc \#26160](https://github.com/oxc-project/oxc/pull/26160)\
 Fixed false positives in `no-useless-spread` so spreads around `slice()` results are preserved when the receiver type is unknown.
 
-[workerd \#7174](https://github.com/cloudflare/workerd/pull/7174)\
-Added `console.trace()` stack output to worker logs while preserving existing Inspector and tail behavior.
-
 [opentelemetry-js-contrib \#3707](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3707)\
 Prevented duplicate span completion when an `ioredis` callback fires more than once.
 
@@ -93,7 +90,10 @@ Found that the built-in async resolver could not reach the new optimization path
 Reproduced assertion-state collisions between concurrent tests with identical titles and proposed a unique execution identifier.
 
 <details>
-<summary>Closed without merge (1)</summary>
+<summary>Closed without merge (2)</summary>
+
+[workerd \#7174](https://github.com/cloudflare/workerd/pull/7174)\
+Added `console.trace()` stack output to worker logs while preserving existing Inspector and tail behavior.
 
 [langchainjs \#11329](https://github.com/langchain-ai/langchainjs/pull/11329)\
 Made `ChatBedrockConverse` honor retry settings, limiting streaming retries to initialization to avoid duplicate output.

@@ -103,11 +103,11 @@
       "number": 7174,
       "url": "https://github.com/cloudflare/workerd/pull/7174",
       "title": "Add console.trace() output to worker logs",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "createdAt": "2026-08-28T21:56:14Z",
       "mergedAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-04T04:10:29Z"
     },
     {
       "repo": "dheerajjha/mcp-migrate",
@@ -338,5 +338,5 @@
       "submittedAt": "2026-09-07T22:09:06Z"
     }
   ],
-  "checkedAt": "2026-10-29T01:01:53.544Z"
+  "checkedAt": "2026-12-08T18:44:11.337Z"
 }
