@@ -4,6 +4,9 @@
 
 ## マージ済み
 
+[Jest \#16431](https://github.com/jestjs/jest/pull/16431)\
+カスタムレポーターの完了通知前に、未実行ファイルも含むカバレッジ結果を参照できるよう修正。
+
 [opentelemetry-js-contrib \#3710](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3710)\
 SQS・SNSがメッセージを拒否する原因となる空のコンテキスト伝播属性を除外し、属性数の上限10件の判定も修正。
 
@@ -35,9 +38,6 @@ skipまたはtodoの後も`currentlyRunningTest`が残る問題を修正。
 非表示項目数を一覧へ表示。不正値の検証とテストも追加。
 
 ## 進行中
-
-[Jest \#16431](https://github.com/jestjs/jest/pull/16431)\
-カスタムレポーターの完了通知前に、未実行ファイルも含むカバレッジ結果を参照できるよう修正。
 
 [Jest \#16427](https://github.com/jestjs/jest/pull/16427)\
 同じ依存モジュールが別々にインストールされているとモックが適用されない理由と、回避方法をドキュメントに追加。

@@ -4,6 +4,9 @@
 
 ## Merged
 
+[Jest \#16431](https://github.com/jestjs/jest/pull/16431)\
+Made coverage results, including untested files, available to custom reporters before their completion callbacks run.
+
 [opentelemetry-js-contrib \#3710](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3710)\
 Excluded empty context propagation attributes that cause SQS and SNS to reject messages, and corrected handling of the 10-attribute limit.
 
@@ -35,9 +38,6 @@ Standardized sidebar icon sizes and added regression tests.
 Displayed the number of hidden items in the list and added validation and tests for invalid values.
 
 ## Open
-
-[Jest \#16431](https://github.com/jestjs/jest/pull/16431)\
-Made coverage results, including untested files, available to custom reporters before their completion callbacks run.
 
 [Jest \#16427](https://github.com/jestjs/jest/pull/16427)\
 Documented why mocks can miss separately installed copies of a dependency and how to work around it.

@@ -191,11 +191,11 @@
       "number": 16431,
       "url": "https://github.com/jestjs/jest/pull/16431",
       "title": "fix: prepare coverage before notifying reporters",
-      "state": "open",
+      "state": "closed",
       "draft": false,
       "createdAt": "2026-09-07T22:13:32Z",
-      "mergedAt": null,
-      "closedAt": null
+      "mergedAt": "2026-12-22T12:37:13Z",
+      "closedAt": "2026-12-22T12:37:13Z"
     },
     {
       "repo": "langchain-ai/langchainjs",
@@ -338,5 +338,5 @@
       "submittedAt": "2026-09-07T22:09:06Z"
     }
   ],
-  "checkedAt": "2026-12-08T18:44:11.337Z"
+  "checkedAt": "2026-12-22T19:26:36.136Z"
 }
