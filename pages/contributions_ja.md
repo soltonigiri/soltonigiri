@@ -4,6 +4,9 @@
 
 ## マージ済み
 
+[Jest \#16427](https://github.com/jestjs/jest/pull/16427)\
+同じ依存モジュールが別々にインストールされているとモックが適用されない理由と、回避方法をドキュメントに追加。
+
 [Jest \#16431](https://github.com/jestjs/jest/pull/16431)\
 カスタムレポーターの完了通知前に、未実行ファイルも含むカバレッジ結果を参照できるよう修正。
 
@@ -38,9 +41,6 @@ skipまたはtodoの後も`currentlyRunningTest`が残る問題を修正。
 非表示項目数を一覧へ表示。不正値の検証とテストも追加。
 
 ## 進行中
-
-[Jest \#16427](https://github.com/jestjs/jest/pull/16427)\
-同じ依存モジュールが別々にインストールされているとモックが適用されない理由と、回避方法をドキュメントに追加。
 
 [oxc \#26160](https://github.com/oxc-project/oxc/pull/26160)\
 `no-useless-spread`の誤検出を修正し、呼び出し元の型が不明な`slice()`の結果ではスプレッド構文を維持。

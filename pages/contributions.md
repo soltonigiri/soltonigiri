@@ -4,6 +4,9 @@
 
 ## Merged
 
+[Jest \#16427](https://github.com/jestjs/jest/pull/16427)\
+Documented why mocks can miss separately installed copies of a dependency and how to work around it.
+
 [Jest \#16431](https://github.com/jestjs/jest/pull/16431)\
 Made coverage results, including untested files, available to custom reporters before their completion callbacks run.
 
@@ -38,9 +41,6 @@ Standardized sidebar icon sizes and added regression tests.
 Displayed the number of hidden items in the list and added validation and tests for invalid values.
 
 ## Open
-
-[Jest \#16427](https://github.com/jestjs/jest/pull/16427)\
-Documented why mocks can miss separately installed copies of a dependency and how to work around it.
 
 [oxc \#26160](https://github.com/oxc-project/oxc/pull/26160)\
 Fixed false positives in `no-useless-spread` so spreads around `slice()` results are preserved when the receiver type is unknown.
