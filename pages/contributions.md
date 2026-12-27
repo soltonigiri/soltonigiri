@@ -4,6 +4,9 @@
 
 ## Merged
 
+[Jest \#16402](https://github.com/jestjs/jest/pull/16402)\
+Added ESM support for `snapshotResolver` and `snapshotSerializers`.
+
 [Jest \#16427](https://github.com/jestjs/jest/pull/16427)\
 Documented why mocks can miss separately installed copies of a dependency and how to work around it.
 
@@ -47,9 +50,6 @@ Fixed false positives in `no-useless-spread` so spreads around `slice()` results
 
 [opentelemetry-js-contrib \#3707](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3707)\
 Prevented duplicate span completion when an `ioredis` callback fires more than once.
-
-[Jest \#16402](https://github.com/jestjs/jest/pull/16402)\
-Added ESM support for `snapshotResolver` and `snapshotSerializers`.
 
 ## Reviews and investigations
 

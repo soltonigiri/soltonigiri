@@ -4,6 +4,9 @@
 
 ## マージ済み
 
+[Jest \#16402](https://github.com/jestjs/jest/pull/16402)\
+`snapshotResolver`と`snapshotSerializers`のESM対応を追加。
+
 [Jest \#16427](https://github.com/jestjs/jest/pull/16427)\
 同じ依存モジュールが別々にインストールされているとモックが適用されない理由と、回避方法をドキュメントに追加。
 
@@ -47,9 +50,6 @@ skipまたはtodoの後も`currentlyRunningTest`が残る問題を修正。
 
 [opentelemetry-js-contrib \#3707](https://github.com/open-telemetry/opentelemetry-js-contrib/pull/3707)\
 `ioredis` callbackが複数回呼ばれてもspanを重複終了しないよう修正。
-
-[Jest \#16402](https://github.com/jestjs/jest/pull/16402)\
-`snapshotResolver`と`snapshotSerializers`のESM対応を追加。
 
 ## レビュー・調査
 
